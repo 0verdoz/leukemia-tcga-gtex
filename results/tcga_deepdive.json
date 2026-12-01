@@ -1,0 +1,57 @@
+{
+  "sanity_seed42_test_roc_auc": 1.0,
+  "threshold_scan": {
+    "0.3": {
+      "accuracy": 1.0,
+      "recall_LAML": 1.0,
+      "recall_GTEx": 1.0
+    },
+    "0.4": {
+      "accuracy": 1.0,
+      "recall_LAML": 1.0,
+      "recall_GTEx": 1.0
+    },
+    "0.5": {
+      "accuracy": 1.0,
+      "recall_LAML": 1.0,
+      "recall_GTEx": 1.0
+    },
+    "0.6": {
+      "accuracy": 1.0,
+      "recall_LAML": 1.0,
+      "recall_GTEx": 1.0
+    },
+    "0.7": {
+      "accuracy": 1.0,
+      "recall_LAML": 1.0,
+      "recall_GTEx": 1.0
+    },
+    "0.8": {
+      "accuracy": 1.0,
+      "recall_LAML": 1.0,
+      "recall_GTEx": 1.0
+    },
+    "0.9": {
+      "accuracy": 1.0,
+      "recall_LAML": 1.0,
+      "recall_GTEx": 1.0
+    }
+  },
+  "feature_stability": {
+    "in_all_5_seeds": 143,
+    "in_any_seed": 268
+  },
+  "batch_test": {
+    "TCGA-BRCA tumour": {
+      "n": 50,
+      "fraction_called_LAML": 0.92,
+      "mean_P_LAML": 0.92
+    },
+    "GTEx muscle": {
+      "n": 50,
+      "fraction_called_LAML": 0.0,
+      "mean_P_LAML": 0.0
+    }
+  },
+  "verdict": "PROJECT DETECTOR"
+}

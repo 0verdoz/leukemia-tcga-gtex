@@ -1,0 +1,596 @@
+{
+  "per_seed": {
+    "random_forest__no_smote": [
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      }
+    ],
+    "random_forest__smote": [
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      }
+    ],
+    "gradient_boosting__no_smote": [
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      }
+    ],
+    "gradient_boosting__smote": [
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 0.9796,
+        "roc_auc": 0.9643,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 0.9286,
+        "precision_LAML": 0.9722
+      },
+      {
+        "accuracy": 0.9796,
+        "roc_auc": 0.9643,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 0.9286,
+        "precision_LAML": 0.9722
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      }
+    ],
+    "logistic_regression__no_smote": [
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      }
+    ],
+    "logistic_regression__smote": [
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      }
+    ],
+    "fnn__class_weight": [
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 0.9796,
+        "roc_auc": 1.0,
+        "recall_LAML": 0.9714,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      }
+    ],
+    "fnn__smote": [
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      }
+    ],
+    "rnn__class_weight": [
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 0.9796,
+        "roc_auc": 1.0,
+        "recall_LAML": 0.9714,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      }
+    ],
+    "rnn__smote": [
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      },
+      {
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "recall_LAML": 1.0,
+        "recall_GTEx": 1.0,
+        "precision_LAML": 1.0
+      }
+    ]
+  },
+  "summary": {
+    "random_forest__no_smote": {
+      "accuracy": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "roc_auc": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_GTEx": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "precision_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "random_forest__smote": {
+      "accuracy": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "roc_auc": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_GTEx": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "precision_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "gradient_boosting__no_smote": {
+      "accuracy": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "roc_auc": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_GTEx": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "precision_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "gradient_boosting__smote": {
+      "accuracy": {
+        "mean": 0.9918,
+        "std": 0.01
+      },
+      "roc_auc": {
+        "mean": 0.9857,
+        "std": 0.0175
+      },
+      "recall_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_GTEx": {
+        "mean": 0.9714,
+        "std": 0.035
+      },
+      "precision_LAML": {
+        "mean": 0.9889,
+        "std": 0.0136
+      }
+    },
+    "logistic_regression__no_smote": {
+      "accuracy": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "roc_auc": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_GTEx": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "precision_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "logistic_regression__smote": {
+      "accuracy": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "roc_auc": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_GTEx": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "precision_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "fnn__class_weight": {
+      "accuracy": {
+        "mean": 0.9959,
+        "std": 0.0082
+      },
+      "roc_auc": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_LAML": {
+        "mean": 0.9943,
+        "std": 0.0114
+      },
+      "recall_GTEx": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "precision_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "fnn__smote": {
+      "accuracy": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "roc_auc": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_GTEx": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "precision_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "rnn__class_weight": {
+      "accuracy": {
+        "mean": 0.9959,
+        "std": 0.0082
+      },
+      "roc_auc": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_LAML": {
+        "mean": 0.9943,
+        "std": 0.0114
+      },
+      "recall_GTEx": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "precision_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "rnn__smote": {
+      "accuracy": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "roc_auc": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall_GTEx": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "precision_LAML": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    }
+  }
+}
