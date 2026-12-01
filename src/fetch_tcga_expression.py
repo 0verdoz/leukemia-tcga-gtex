@@ -57,7 +57,7 @@ for i in range(0, len(genes), CHUNK):
 
 expr = pd.concat(frames, axis=1)
 # The matrix ships one non-gene row called 'sampleID' (an artifact of the
-# Xena export — one value per sample, up to 19031, not expression). Drop it.
+# Xena export - one value per sample, up to 19031, not expression). Drop it.
 if "sampleID" in expr.columns:
     expr = expr.drop(columns=["sampleID"])
     print("dropped artifact row 'sampleID'")

@@ -1,4 +1,4 @@
-"""TCGA deep dive — same treatment as the Rahi deep dive, plus the batch test.
+"""TCGA deep dive - same treatment as the Rahi deep dive, plus the batch test.
 
 Everything is refit in memory from the raw expression files (no pickle is
 loaded): the seed-42 pipeline + GB+SMOTE champion, then
@@ -8,7 +8,7 @@ loaded): the seed-42 pipeline + GB+SMOTE champion, then
 3. Feature stability: refit preprocessing on each of the 5 seeds, count how
    many of the 200 selected genes appear in all 5 / in any.
 4. THE BATCH TEST: run the champion on 50 TCGA breast tumours + 50 GTEx
-   skeletal-muscle samples — neither is LAML nor blood. If the model calls
+   skeletal-muscle samples - neither is LAML nor blood. If the model calls
    the TCGA tumours "LAML" and the GTEx muscle "GTEx", it is a project
    detector, and the 1.0000 ROC-AUC is a batch artefact, not leukaemia
    biology. (The top genes are already suspicious: pseudogenes such as
@@ -68,7 +68,7 @@ X_s, y_s = SMOTE(random_state=42, k_neighbors=5).fit_resample(X_tr_p, y_tr)
 champion = HistGradientBoostingClassifier(random_state=42)
 champion.fit(X_s, y_s)
 proba_te = champion.predict_proba(X_te_p)[:, 1]
-print(f"sanity — seed-42 test ROC-AUC: {roc_auc_score(y_te, proba_te):.4f} "
+print(f"sanity - seed-42 test ROC-AUC: {roc_auc_score(y_te, proba_te):.4f} "
       f"(saved run said 1.0000 for GB no-SMOTE; SMOTE variant 0.9857 mean)", flush=True)
 
 # ------------------------------------------------------------------ 2. threshold scan

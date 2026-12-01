@@ -1,4 +1,4 @@
-"""TCGA-LAML + GTEx whole-blood classifier — same pipeline as Rahi v2.
+"""TCGA-LAML + GTEx whole-blood classifier - same pipeline as Rahi v2.
 
 Same 5 seeds, same preprocessing (KNN impute -> variance filter ->
 SelectKBest(200) -> scaler, fit on train only), same models (RF / GB / LR x
@@ -13,7 +13,7 @@ Differences from Rahi, stated plainly:
   not on shared genes.
 - Imbalance: 173 LAML / 70 GTEx (71/29) vs Rahi's 88/12. SMOTE matters less.
 - Missing values: none (0 in the fetched matrix), so the KNN imputer is a
-  no-op here — kept in the pipeline only so the two runs match.
+  no-op here - kept in the pipeline only so the two runs match.
 - Same structural confound as Rahi: cases come from one project (TCGA),
   controls from another (GTEx). No same-project check is possible for this
   pair (GTEx has no leukaemia, TCGA-LAML has no normal blood), so the deep
@@ -216,7 +216,7 @@ _, X_tr_p, _, y_tr, _ = splits[0]
 champion = fit_sklearn("gradient_boosting", X_tr_p, y_tr, True, seed)
 joblib.dump(champion, os.path.join(RESULTS, "tcga_v1_model.pkl"))
 # The SelectKBest mask is over the post-variance-filter features (48,256),
-# not the raw 60,498 columns — apply both masks in order.
+# not the raw 60,498 columns - apply both masks in order.
 var_mask = pipes[seed].named_steps["var"].get_support()
 sel_mask = pipes[seed].named_steps["sel"].get_support()
 genes = expr.columns[var_mask][sel_mask].tolist()

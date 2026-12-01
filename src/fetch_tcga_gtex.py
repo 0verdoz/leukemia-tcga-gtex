@@ -1,7 +1,7 @@
 """Fetch TCGA-LAML + GTEx whole-blood sample lists from the UCSC Xena Toil hub.
 
 The Toil recompute (TCGA TARGET GTEx cohort) processed TCGA and GTEx with the
-same pipeline, which is what makes this comparison fair — the known trap with
+same pipeline, which is what makes this comparison fair - the known trap with
 TCGA-vs-GTEx is batch effects, and same-pipeline data is the defence.
 
 Step 1 (this script): pull the phenotype table and pick the samples.
@@ -53,7 +53,7 @@ print("detailed_category values among whole-blood picks:")
 print(pheno.loc[is_blood, "detailed_category"].value_counts(dropna=False).head(10))
 
 # The paper used 150 AML + 70 GTEx. Take all LAML, and the first 70 whole
-# blood by sample ID (deterministic) — same ratio as the paper.
+# blood by sample ID (deterministic) - same ratio as the paper.
 laml_ids = sorted(pheno.index[is_laml].tolist())
 blood_ids = sorted(pheno.index[is_blood].tolist())[:70]
 print(f"\nselected: {len(laml_ids)} LAML + {len(blood_ids)} GTEx whole blood")

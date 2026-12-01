@@ -2,7 +2,7 @@
 
 Reproduces the exact seed-42 split + pipeline from train_tcga.py, fits the
 GB+SMOTE champion, saves the model + its 200 selected genes, and prints the
-top genes by F-statistic and by model importance — the first look at whether
+top genes by F-statistic and by model importance - the first look at whether
 the perfect 1.0 separation is disease biology or a TCGA-vs-GTEx batch signal.
 """
 
@@ -58,7 +58,7 @@ for i in order[:20]:
     print(f"  {genes[i]:25s} F={scores[i]:.1f}")
 
 # Permutation importance is slow on 200 features; use the GB model only if it
-# exposes importances — HistGB has none, so report the F ranking above and
+# exposes importances - HistGB has none, so report the F ranking above and
 # the mean expression gap per top gene instead.
 X_laml = X[y == 1]
 X_gtex = X[y == 0]
