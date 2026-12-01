@@ -1,0 +1,10 @@
+# Data (fetched from UCSC Xena by the scripts; not redistributed here)
+data/
+# Virtual environment
+venv/
+__pycache__/
+*.py[cod]
+# Saved models (refit from the fetched data with src/train_tcga.py)
+*.pkl
+# OS / editor
+.DS_Store

@@ -1,0 +1,11 @@
+# Install with: pip install -r requirements.txt
+# Python 3.12. TensorFlow is the CPU build; the DL models are small.
+scikit-learn==1.9.1
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+imbalanced-learn==0.14.2
+tensorflow-cpu==2.22.0
+joblib==1.6.0
+xenaPython==1.0.14
+requests==2.34.2
