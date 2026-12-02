@@ -1,0 +1,744 @@
+{
+  "positive_class": "LAML (1 = LAML, 0 = GTEx whole blood)",
+  "threshold": 0.5,
+  "seeds": [
+    42,
+    7,
+    123,
+    2024,
+    99
+  ],
+  "test_size_per_seed": {
+    "n": 49,
+    "n_LAML": 35,
+    "n_GTEx": 14
+  },
+  "held_out_pooled": {
+    "random_forest__no_smote": {
+      "method": "refit (exact train_tcga.py recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 175,
+        "FP": 0,
+        "TN": 70,
+        "FN": 0,
+        "n": 245,
+        "correct": 245,
+        "accuracy": 1.0
+      }
+    },
+    "random_forest__smote": {
+      "method": "refit (exact train_tcga.py recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 175,
+        "FP": 0,
+        "TN": 70,
+        "FN": 0,
+        "n": 245,
+        "correct": 245,
+        "accuracy": 1.0
+      }
+    },
+    "gradient_boosting__no_smote": {
+      "method": "refit (exact train_tcga.py recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 175,
+        "FP": 0,
+        "TN": 70,
+        "FN": 0,
+        "n": 245,
+        "correct": 245,
+        "accuracy": 1.0
+      }
+    },
+    "gradient_boosting__smote": {
+      "method": "refit (exact train_tcga.py recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 1,
+          "TN": 13,
+          "FN": 0,
+          "n": 49,
+          "correct": 48,
+          "accuracy": 0.9796
+        },
+        {
+          "TP": 35,
+          "FP": 1,
+          "TN": 13,
+          "FN": 0,
+          "n": 49,
+          "correct": 48,
+          "accuracy": 0.9796
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 175,
+        "FP": 2,
+        "TN": 68,
+        "FN": 0,
+        "n": 245,
+        "correct": 243,
+        "accuracy": 0.9918
+      }
+    },
+    "logistic_regression__no_smote": {
+      "method": "refit (exact train_tcga.py recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 175,
+        "FP": 0,
+        "TN": 70,
+        "FN": 0,
+        "n": 245,
+        "correct": 245,
+        "accuracy": 1.0
+      }
+    },
+    "logistic_regression__smote": {
+      "method": "refit (exact train_tcga.py recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 175,
+        "FP": 0,
+        "TN": 70,
+        "FN": 0,
+        "n": 245,
+        "correct": 245,
+        "accuracy": 1.0
+      }
+    },
+    "fnn__class_weight": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 34,
+          "FP": 0,
+          "TN": 14,
+          "FN": 1,
+          "n": 49,
+          "correct": 48,
+          "accuracy": 0.9796
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 174,
+        "FP": 0,
+        "TN": 70,
+        "FN": 1,
+        "n": 245,
+        "correct": 244,
+        "accuracy": 0.9959
+      }
+    },
+    "fnn__smote": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 175,
+        "FP": 0,
+        "TN": 70,
+        "FN": 0,
+        "n": 245,
+        "correct": 245,
+        "accuracy": 1.0
+      }
+    },
+    "rnn__class_weight": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 34,
+          "FP": 0,
+          "TN": 14,
+          "FN": 1,
+          "n": 49,
+          "correct": 48,
+          "accuracy": 0.9796
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 174,
+        "FP": 0,
+        "TN": 70,
+        "FN": 1,
+        "n": 245,
+        "correct": 244,
+        "accuracy": 0.9959
+      }
+    },
+    "rnn__smote": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        },
+        {
+          "TP": 35,
+          "FP": 0,
+          "TN": 14,
+          "FN": 0,
+          "n": 49,
+          "correct": 49,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 175,
+        "FP": 0,
+        "TN": 70,
+        "FN": 0,
+        "n": 245,
+        "correct": 245,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "cross_tissue": {
+    "note": "All 100 cross-tissue samples are NOT LAML, so TP = 0 and FN = 0 by construction. FP is a sample from another project wrongly called leukaemia.",
+    "n": 100,
+    "per_model": {
+      "gradient_boosting__smote (champion)": {
+        "per_group": {
+          "TCGA-BRCA tumour": {
+            "TP": 0,
+            "FP": 46,
+            "TN": 4,
+            "FN": 0,
+            "n": 50,
+            "correct": 4,
+            "accuracy": 0.08
+          },
+          "GTEx muscle": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 50,
+            "FN": 0,
+            "n": 50,
+            "correct": 50,
+            "accuracy": 1.0
+          }
+        },
+        "overall": {
+          "TP": 0,
+          "FP": 46,
+          "TN": 54,
+          "FN": 0,
+          "n": 100,
+          "correct": 54,
+          "accuracy": 0.54
+        }
+      },
+      "random_forest__smote": {
+        "per_group": {
+          "TCGA-BRCA tumour": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 50,
+            "FN": 0,
+            "n": 50,
+            "correct": 50,
+            "accuracy": 1.0
+          },
+          "GTEx muscle": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 50,
+            "FN": 0,
+            "n": 50,
+            "correct": 50,
+            "accuracy": 1.0
+          }
+        },
+        "overall": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 100,
+          "FN": 0,
+          "n": 100,
+          "correct": 100,
+          "accuracy": 1.0
+        }
+      },
+      "gradient_boosting__no_smote": {
+        "per_group": {
+          "TCGA-BRCA tumour": {
+            "TP": 0,
+            "FP": 45,
+            "TN": 5,
+            "FN": 0,
+            "n": 50,
+            "correct": 5,
+            "accuracy": 0.1
+          },
+          "GTEx muscle": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 50,
+            "FN": 0,
+            "n": 50,
+            "correct": 50,
+            "accuracy": 1.0
+          }
+        },
+        "overall": {
+          "TP": 0,
+          "FP": 45,
+          "TN": 55,
+          "FN": 0,
+          "n": 100,
+          "correct": 55,
+          "accuracy": 0.55
+        }
+      },
+      "logistic_regression__smote": {
+        "per_group": {
+          "TCGA-BRCA tumour": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 50,
+            "FN": 0,
+            "n": 50,
+            "correct": 50,
+            "accuracy": 1.0
+          },
+          "GTEx muscle": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 50,
+            "FN": 0,
+            "n": 50,
+            "correct": 50,
+            "accuracy": 1.0
+          }
+        },
+        "overall": {
+          "TP": 0,
+          "FP": 0,
+          "TN": 100,
+          "FN": 0,
+          "n": 100,
+          "correct": 100,
+          "accuracy": 1.0
+        }
+      }
+    }
+  }
+}
