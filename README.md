@@ -204,3 +204,8 @@ leukemia-tcga-gtex/
   pass mark.
 - Or a control cohort from TCGA itself - which does not exist for blood.
   The honest fix is a different dataset.
+
+## License
+
+The code in this repository, and any model weights released with it, are available under the MIT License (see LICENSE). The datasets are not covered by this license: TCGA and GTEx data remain under their original providers' terms.
+
