@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "TCGA+GTEx AML classifier, and why its perfect score is fake"
+abstract: "AML vs normal blood classifier from TCGA and GTEx, with analysis showing the perfect score is a batch artefact."
+authors:
+  - family-names: "William"
+    given-names: "Michel"
+repository-code: "https://github.com/0verdoz/leukemia-tcga-gtex"
+license: MIT
